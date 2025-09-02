@@ -1,0 +1,81 @@
+/* Styling */
+
+/* Body styling */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #e6e0f8; /* Light purple */
+  color: #222;
+}
+
+/* Navigation bar */
+.top-nav {
+  padding: 10px 16px;
+  background: linear-gradient(90deg, #6a0dad, #8a2be2); /* Purple */
+  color: #fff;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+a {
+  text-decoration: none;
+}
+
+.nav-link {
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  border-radius: 6px;
+}
+
+/* Hover effect */
+.nav-link:hover {
+  background: rgba(255, 255, 255, 0.2); /* Light purple on hover */
+}
+
+/* Page container */
+.container {
+  padding: 20px;
+}
+
+/* Input and button row */
+.input-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+input[type="text"] {
+  padding: 8px;
+  font-size: 16px;
+  flex: 1;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Add Button */
+button {
+  padding: 8px 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background-color: #6a0dad;  /* Purple */
+  color: white;
+}
+
+/* Hover effect */
+button:hover {
+  background-color: #8a2be2;  /* Lighter purple */
+}
+
+h1 {
+  margin: 0;
+  font-size: 28px;
+}
